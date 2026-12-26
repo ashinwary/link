@@ -26,6 +26,7 @@ ul{list-style:none}
 .yt{background:#d4202a}
 .tt{background:#000;border:1px solid #3a3a3a;box-shadow:inset 2px 0 0 #25f4ee,inset -2px 0 0 #fe2c55}
 .fb{background:#0f63d6}
+.ig{background:linear-gradient(90deg,#7a35b8,#c42a6b)}
 .social li:last-child:nth-child(odd){grid-column:1/-1}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .foot{text-align:center;color:var(--muted);font-size:12px;margin-top:36px}
